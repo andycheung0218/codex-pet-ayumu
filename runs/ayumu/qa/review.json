@@ -119,22 +119,7 @@
           "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 20005,
-          "bbox": [
-            17,
-            5,
-            175,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 456
-        },
-        {
-          "index": 1,
-          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\01.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 19793,
+          "nontransparent_pixels": 18527,
           "bbox": [
             22,
             5,
@@ -142,89 +127,44 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 422
+          "chroma_adjacent_pixels": 413
+        },
+        {
+          "index": 1,
+          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18246,
+          "bbox": [
+            24,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 351
         },
         {
           "index": 2,
           "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 18920,
+          "nontransparent_pixels": 18545,
           "bbox": [
-            23,
+            21,
             5,
-            168,
+            171,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 400
+          "chroma_adjacent_pixels": 347
         },
         {
           "index": 3,
           "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 19598,
-          "bbox": [
-            24,
-            5,
-            167,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 440
-        },
-        {
-          "index": 4,
-          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\04.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 18288,
-          "bbox": [
-            27,
-            5,
-            164,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 417
-        },
-        {
-          "index": 5,
-          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\05.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 18959,
-          "bbox": [
-            26,
-            5,
-            166,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 453
-        },
-        {
-          "index": 6,
-          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\06.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 18906,
-          "bbox": [
-            26,
-            5,
-            166,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 403
-        },
-        {
-          "index": 7,
-          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\07.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 18805,
+          "nontransparent_pixels": 16878,
           "bbox": [
             25,
             5,
@@ -232,7 +172,67 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 424
+          "chroma_adjacent_pixels": 298
+        },
+        {
+          "index": 4,
+          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17369,
+          "bbox": [
+            25,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 375
+        },
+        {
+          "index": 5,
+          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17145,
+          "bbox": [
+            25,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 357
+        },
+        {
+          "index": 6,
+          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17634,
+          "bbox": [
+            24,
+            5,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 353
+        },
+        {
+          "index": 7,
+          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17072,
+          "bbox": [
+            26,
+            5,
+            165,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 327
         }
       ]
     },
@@ -250,94 +250,19 @@
           "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 18805,
+          "nontransparent_pixels": 20005,
           "bbox": [
-            25,
+            17,
             5,
-            166,
+            175,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 424
+          "chroma_adjacent_pixels": 456
         },
         {
           "index": 1,
           "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\01.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 18906,
-          "bbox": [
-            26,
-            5,
-            166,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 403
-        },
-        {
-          "index": 2,
-          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\02.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 18959,
-          "bbox": [
-            26,
-            5,
-            166,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 453
-        },
-        {
-          "index": 3,
-          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\03.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 18288,
-          "bbox": [
-            27,
-            5,
-            164,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 417
-        },
-        {
-          "index": 4,
-          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\04.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 19598,
-          "bbox": [
-            24,
-            5,
-            167,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 440
-        },
-        {
-          "index": 5,
-          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\05.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 18920,
-          "bbox": [
-            23,
-            5,
-            168,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 400
-        },
-        {
-          "index": 6,
-          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\06.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 19793,
@@ -351,19 +276,94 @@
           "chroma_adjacent_pixels": 422
         },
         {
+          "index": 2,
+          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18920,
+          "bbox": [
+            23,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 400
+        },
+        {
+          "index": 3,
+          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19598,
+          "bbox": [
+            24,
+            5,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 440
+        },
+        {
+          "index": 4,
+          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18288,
+          "bbox": [
+            27,
+            5,
+            164,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 417
+        },
+        {
+          "index": 5,
+          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18959,
+          "bbox": [
+            26,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 453
+        },
+        {
+          "index": 6,
+          "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18906,
+          "bbox": [
+            26,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 403
+        },
+        {
           "index": 7,
           "file": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\07.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 20005,
+          "nontransparent_pixels": 18805,
           "bbox": [
-            17,
+            25,
             5,
-            175,
+            166,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 456
+          "chroma_adjacent_pixels": 424
         }
       ]
     },
