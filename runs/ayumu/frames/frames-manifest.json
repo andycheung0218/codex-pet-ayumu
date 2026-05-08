@@ -1,0 +1,125 @@
+{
+  "ok": true,
+  "chroma_key": {
+    "hex": "#0000FF",
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "threshold": 96.0
+  },
+  "rows": [
+    {
+      "state": "idle",
+      "frames": [
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\idle\\00.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\idle\\01.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\idle\\02.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\idle\\03.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\idle\\04.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\idle\\05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running-right",
+      "frames": [
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\00.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\01.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\02.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\03.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\04.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\05.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\06.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-right\\07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running-left",
+      "frames": [
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\00.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\01.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\02.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\03.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\04.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\05.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\06.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running-left\\07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "waving",
+      "frames": [
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\waving\\00.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\waving\\01.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\waving\\02.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\waving\\03.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "jumping",
+      "frames": [
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\jumping\\00.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\jumping\\01.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\jumping\\02.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\jumping\\03.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\jumping\\04.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "failed",
+      "frames": [
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\failed\\00.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\failed\\01.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\failed\\02.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\failed\\03.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\failed\\04.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\failed\\05.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\failed\\06.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\failed\\07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "waiting",
+      "frames": [
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\waiting\\00.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\waiting\\01.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\waiting\\02.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\waiting\\03.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\waiting\\04.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\waiting\\05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running",
+      "frames": [
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running\\00.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running\\01.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running\\02.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running\\03.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running\\04.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\running\\05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "review",
+      "frames": [
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\review\\00.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\review\\01.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\review\\02.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\review\\03.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\review\\04.png",
+        "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\frames\\review\\05.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

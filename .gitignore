@@ -1,4 +1,5 @@
-runs/
+runs/**/*.png
+runs/**/*.jpg
 
 # Local OS/editor noise
 .DS_Store

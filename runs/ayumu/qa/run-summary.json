@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "run_dir": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu",
+  "spritesheet": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\final\\spritesheet.webp",
+  "validation": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\final\\validation.json",
+  "contact_sheet": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\qa\\contact-sheet.png",
+  "review": "E:\\GitRepos\\codex-pet-ayumu\\runs\\ayumu\\qa\\review.json",
+  "videos": null,
+  "package": "C:\\Users\\Andy Cheung\\.codex\\pets\\ayumu"
+}
